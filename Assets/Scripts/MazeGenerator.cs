@@ -8,6 +8,7 @@ public class MazeGenerator : MonoBehaviour
 
     public GameObject wallPrefab;
     public GameObject floorPrefab;
+    public Transform player;   
 
     int[,] maze;
 
@@ -15,6 +16,7 @@ public class MazeGenerator : MonoBehaviour
     {
         GenerateMaze();
         BuildMaze();
+        player.transform.position = FindCenter();
     }
 
     void GenerateMaze()
@@ -85,5 +87,29 @@ public class MazeGenerator : MonoBehaviour
             }
         }
     }
+    Vector3 FindCenter()
+    {
+        int cx = width / 2;
+        int cy = height / 2;
+
+        for(int r = 0; r < width; r++)
+        {
+            for(int dx = -r; dx <= r; dx++)
+            {
+                for(int dy = -r; dy <= r; dy++)
+                {
+                    int x = cx + dx;
+                    int y = cy + dy;
+
+                    if(maze[x,y] == 1)
+                    {
+                        return new Vector3(x,1,y);
+                    }
+                }
+            }
+        }
+
+        return Vector3.zero;
+    }                                           
 }
 
