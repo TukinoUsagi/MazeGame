@@ -2,8 +2,12 @@ using UnityEngine;
 
 public class PlayerMove : MonoBehaviour
 {
+    public float moveSpeed = 5f;
+    public float rotateSpeed = 120f;
+
+    public Joystick joystick;
+
     CharacterController controller;
-    float speed = 5f;
 
     void Start()
     {
@@ -12,11 +16,15 @@ public class PlayerMove : MonoBehaviour
 
     void Update()
     {
-        float h = Input.GetAxis("Horizontal");
-        float v = Input.GetAxis("Vertical");
+        float move = Input.GetAxis("Vertical");     // 前後
+        float turn = Input.GetAxis("Horizontal");   // 左右
 
-        Vector3 move = new Vector3(h, 0, v);
+        // プレイヤー回転
+        transform.Rotate(0, turn * rotateSpeed * Time.deltaTime, 0);
 
-        controller.Move(move * speed * Time.deltaTime);
+        // 前方向へ移動
+        Vector3 forward = transform.forward * move;
+
+        controller.Move(forward * moveSpeed * Time.deltaTime);
     }
 }
