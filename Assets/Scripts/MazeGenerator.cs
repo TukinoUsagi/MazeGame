@@ -1,5 +1,6 @@
 using UnityEngine;
 using System.Collections.Generic;
+using TMPro;
 
 public class MazeGenerator : MonoBehaviour
 {
@@ -9,18 +10,19 @@ public class MazeGenerator : MonoBehaviour
     public GameObject wallPrefab;
     public GameObject floorPrefab;
     public Transform player;   
+    public TMP_Text debugText; // Inspectorで割り当て
 
     int[,] maze;
 
     void Start()
     {
-            Debug.Log("GenerateMaze");  
+            debugText.text = "GenerateMaze：Player Pos: " + transform.position.ToString();
         GenerateMaze();
 
-            Debug.Log("BuildMaze");  
+            debugText.text = "BuildMaze：Player Pos: " + transform.position.ToString();
         BuildMaze();
 
-            Debug.Log("PlacePlayer");          
+            debugText.text = "PlacePlayer：Player Pos: " + transform.position.ToString();
         PlacePlayer();
         //  player.transform.position = FindCenter();
     }
