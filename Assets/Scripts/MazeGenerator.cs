@@ -16,7 +16,8 @@ public class MazeGenerator : MonoBehaviour
     {
         GenerateMaze();
         BuildMaze();
-        player.transform.position = FindCenter();
+        PlacePlayer();
+        //  player.transform.position = FindCenter();
     }
 
     void GenerateMaze()
@@ -110,6 +111,31 @@ public class MazeGenerator : MonoBehaviour
         }
 
         return Vector3.zero;
-    }                                           
+    }   
+
+    void PlacePlayer()
+    {
+        int cx = width / 2;
+        int cy = height / 2;
+
+        for(int r = 0; r < Mathf.Max(width, height); r++)
+        {
+            for(int dx = -r; dx <= r; dx++)
+            {
+                for(int dy = -r; dy <= r; dy++)
+                {
+                    int x = cx + dx;
+                    int y = cy + dy;
+
+                    if (x >= 0 && x < width && y >= 0 && y < height && maze[x,y] == 0)
+                    {
+                        player.transform.position = new Vector3(x, 1, y);
+                        return;
+                    }
+                }
+            }
+        }
+    }
+
 }
 
