@@ -21,8 +21,13 @@ public class PlayerMove : MonoBehaviour
         float keyTurn = Input.GetAxis("Horizontal");
 
         // ジョイスティック
-        float joyMove = joystick.Vertical;
-        float joyTurn = joystick.Horizontal;
+        float joyMove = 0;
+        float joyTurn = 0;
+        
+        if (joystick != null) {
+        	joyMove += joystick.Vertical;
+        	joyTurn += joystick.Horizontal;
+        }
 
         // 合成
         float move = keyMove + joyMove;
@@ -35,8 +40,9 @@ public class PlayerMove : MonoBehaviour
         Vector3 forward = transform.forward * move;
         controller.Move(forward * moveSpeed * Time.deltaTime);
     
-    Debug.Log(joystick.Horizontal);
-    Debug.Log(joystick.Vertical);
-    
+        if (joystick != null) {
+            Debug.Log(joystick.Horizontal);
+            Debug.Log(joystick.Vertical);
+        }
     }
 }
