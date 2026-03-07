@@ -567,3 +567,478 @@ Memory consumption went from 138.2 MB to 132.8 MB.
 Total: 17.963135 ms (FindLiveObjects: 1.213743 ms CreateObjectMapping: 1.544334 ms MarkObjects: 11.666449 ms  DeleteObjects: 3.537299 ms)
 
 Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+Begin MonoManager ReloadAssembly
+[Licensing::Client] Successfully resolved entitlement details
+Symbol file LoadedFromMemory is not a mono symbol file
+- Loaded All Assemblies, in  1.046 seconds
+Refreshing native plugins compatible for Editor in 0.49 ms, found 0 plugins.
+Native extension for LinuxStandalone target not found
+Native extension for Android target not found
+Native extension for WebGL target not found
+Refreshing native plugins compatible for Editor in 0.59 ms, found 0 plugins.
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+[Licensing::Client] Successfully resolved entitlement details
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  1.077 seconds
+Domain Reload Profiling: 2124ms
+	BeginReloadAssembly (256ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (19ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (76ms)
+	RebuildCommonClasses (53ms)
+	RebuildNativeTypeToScriptingClass (14ms)
+	initialDomainReloadingComplete (37ms)
+	LoadAllAssembliesAndSetupDomain (688ms)
+		LoadAssemblies (486ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (270ms)
+			TypeCache.Refresh (10ms)
+				TypeCache.ScanAssembly (0ms)
+			BuildScriptInfoCaches (242ms)
+			ResolveRequiredComponents (14ms)
+	FinalizeReload (1077ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (826ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (21ms)
+			SetLoadedEditorAssemblies (7ms)
+			BeforeProcessingInitializeOnLoad (257ms)
+			ProcessInitializeOnLoadAttributes (432ms)
+			ProcessInitializeOnLoadMethodAttributes (102ms)
+			AfterProcessingInitializeOnLoad (6ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (31ms)
+Refreshing native plugins compatible for Editor in 0.58 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6604 unused Assets / (4.6 MB). Loaded Objects now: 7464.
+Memory consumption went from 138.2 MB to 133.7 MB.
+Total: 16.325636 ms (FindLiveObjects: 0.955234 ms CreateObjectMapping: 1.814349 ms MarkObjects: 9.952274 ms  DeleteObjects: 3.602582 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+Begin MonoManager ReloadAssembly
+Symbol file LoadedFromMemory is not a mono symbol file
+- Loaded All Assemblies, in  0.914 seconds
+Refreshing native plugins compatible for Editor in 0.56 ms, found 0 plugins.
+Native extension for LinuxStandalone target not found
+Native extension for Android target not found
+Native extension for WebGL target not found
+Refreshing native plugins compatible for Editor in 0.59 ms, found 0 plugins.
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  1.075 seconds
+Domain Reload Profiling: 1991ms
+	BeginReloadAssembly (225ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (20ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (72ms)
+	RebuildCommonClasses (54ms)
+	RebuildNativeTypeToScriptingClass (13ms)
+	initialDomainReloadingComplete (37ms)
+	LoadAllAssembliesAndSetupDomain (586ms)
+		LoadAssemblies (375ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (273ms)
+			TypeCache.Refresh (10ms)
+				TypeCache.ScanAssembly (0ms)
+			BuildScriptInfoCaches (245ms)
+			ResolveRequiredComponents (14ms)
+	FinalizeReload (1076ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (823ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (22ms)
+			SetLoadedEditorAssemblies (7ms)
+			BeforeProcessingInitializeOnLoad (260ms)
+			ProcessInitializeOnLoadAttributes (430ms)
+			ProcessInitializeOnLoadMethodAttributes (98ms)
+			AfterProcessingInitializeOnLoad (6ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (29ms)
+Refreshing native plugins compatible for Editor in 0.67 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6604 unused Assets / (4.6 MB). Loaded Objects now: 7467.
+Memory consumption went from 138.2 MB to 133.6 MB.
+Total: 17.952545 ms (FindLiveObjects: 0.800059 ms CreateObjectMapping: 1.905462 ms MarkObjects: 12.030200 ms  DeleteObjects: 3.215627 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+Begin MonoManager ReloadAssembly
+[Licensing::Client] Successfully resolved entitlement details
+BuildProfileContext singleton already exists.
+ #0 PlatformStacktrace::GetStacktrace(int)
+ #1 Stacktrace::GetStacktrace(int)
+ #2 DebugStringToFile(DebugStringToFileData const&)
+ #3 DebugLogHandler_CUSTOM_Internal_Log(LogType, LogOption, BindingsManagedSpan*, void*)
+ #4  (Mono JIT Code) (wrapper managed-to-native) UnityEngine.DebugLogHandler:Internal_Log_Injected (UnityEngine.LogType,UnityEngine.LogOption,UnityEngine.Bindings.ManagedSpanWrapper&,intptr)
+ #5  (Mono JIT Code) [DebugLogHandler.cs:10] UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+ #6 ???
+ #7 ???
+ #8 mono_runtime_invoke
+ #9 mono_runtime_invoke_profiled(MonoMethod*, ScriptingObjectPtr, void**, MonoException**, MonoClass*)
+ #10 mono_runtime_object_init_exception(ScriptingObjectPtr, ScriptingCtorCache*, MonoException**)
+ #11 scripting_unity_engine_object_new_and_invoke_default_constructor(ScriptingClassPtr, Object*, ScriptingExceptionPtr*)
+ #12 SerializableManagedRef::RebuildMonoInstance(Object*, ScriptingClassPtr, ScriptingObjectPtr, MonoScript*)
+ #13 PersistentManager::ProduceObject(SerializedFile&, SerializedObjectIdentifier, EntityId, ObjectCreationMode, PersistentManager::LockFlags)
+ #14 PersistentManager::CreateThreadActivationQueueEntry(SerializedFile&, SerializedObjectIdentifier, EntityId, bool, PersistentManager::LockFlags)
+ #15 PersistentManager::ReadAndActivateObjectThreaded(EntityId, SerializedObjectIdentifier const&, SerializedFile*, bool, bool, PersistentManager::LockFlags)
+ #16 PersistentManager::ReadObjectThreaded(EntityId, PersistentManager::LockFlags)
+ #17 PersistentManager::ReadObject(EntityId, AwakeFromLoadMode)
+ #18 PersistentManager::WriteFile(core::basic_string_ref<char>, BuildTargetSelection, TransferInstructionFlags)
+ #19 SaveToSerializedFileAndForget(core::basic_string<char, core::StringStorageDefault<char> > const&, core::vector<Object*, core::allocator<Object*, 0ul> > const&, bool)
+ #20 InternalEditorUtility_CUSTOM_SaveToSerializedFileAndForgetInternal(BindingsManagedSpan*, ScriptingBackendNativeArrayPtrOpaque*, unsigned char)
+ #21  (Mono JIT Code) (wrapper managed-to-native) UnityEditorInternal.InternalEditorUtility:SaveToSerializedFileAndForgetInternal_Injected (UnityEngine.Bindings.ManagedSpanWrapper&,UnityEngine.Object[],bool)
+ #22  (Mono JIT Code) [InternalEditorUtility.bindings.cs:286] UnityEditorInternal.InternalEditorUtility:SaveToSerializedFileAndForget (UnityEngine.Object[],string,bool)
+ #23  (Mono JIT Code) (wrapper runtime-invoke) object:runtime_invoke_void__this__ (object,intptr,intptr,intptr)
+ #24 ???
+ #25 ???
+ #26 mono_runtime_invoke
+ #27 scripting_method_invoke(ScriptingMethodPtr, ScriptingObjectPtr, ScriptingArguments&, ScriptingExceptionPtr*, bool)
+ #28 ScriptingInvocation::Invoke(ScriptingExceptionPtr*, bool)
+ #29 ScriptingInvocation::InvokeChecked(ScriptingExceptionPtr*)
+ #30 SerializableManagedRef::CallMethod(Object&, ScriptingMethodPtr)
+ #31 MonoBehaviour::WillUnloadScriptableObject()
+ #32 MonoManager::RemoveBehavioursFromManager(core::vector<SavedObject, core::allocator<SavedObject, 0ul> >&)
+ #33 MonoManager::BeginReloadAssembly(DomainReloadingData&)
+ #34 MonoManager::ReloadAssembly(AssemblyLoadReason)
+ #35 LoadDomainAndUserAssemblies(AssemblyLoadReason)
+ #36 WorkerDomainReloadV2()
+ #37 AssetImportWorkerClient::ReloadScriptingDomain()
+ #38 core::mutable_function<void ()>::DispatchT<IOService::PostHelper<AssetImportWorkerClient::HandleMessage(PrepareMessage const&)::$_4>(AssetImportWorkerClient::HandleMessage(PrepareMessage const&)::$_4&&, IOService::WrapCallableInFunctionTag)::{lambda()#1}>::Dispatch()
+ #39 asio::detail::completion_handler<core::mutable_function<void ()>, asio::io_context::basic_executor_type<std::allocator<void>, 0u> >::do_complete(void*, asio::detail::scheduler_operation*, std::error_code const&, unsigned long)
+ #40 asio::detail::scheduler::do_run_one(asio::detail::conditionally_enabled_mutex::scoped_lock&, asio::detail::scheduler_thread_info&, std::error_code const&)
+ #41 asio::detail::scheduler::run(std::error_code&)
+ #42 IOService::Run(bool)
+ #43 AssetImportWorkerClient::Run()
+ #44 RunAssetImporterV2()
+ #45 Application::InitializeProject()
+ #46 InitializeUnity(void*)
+ #47 ???
+ #48 ???
+ #49 ???
+ #50 g_main_loop_run
+ #51 gtk_main
+ #52 main
+ #53 __libc_start_call_main
+ #54 __libc_start_main_alias_2
+ #55 _start
+
+[Licensing::Client] Successfully resolved entitlement details
+Symbol file LoadedFromMemory is not a mono symbol file
+- Loaded All Assemblies, in  1.264 seconds
+Refreshing native plugins compatible for Editor in 0.49 ms, found 0 plugins.
+BuildProfileContext singleton already exists.
+ #0 PlatformStacktrace::GetStacktrace(int)
+ #1 Stacktrace::GetStacktrace(int)
+ #2 DebugStringToFile(DebugStringToFileData const&)
+ #3 DebugLogHandler_CUSTOM_Internal_Log(LogType, LogOption, BindingsManagedSpan*, void*)
+ #4  (Mono JIT Code) (wrapper managed-to-native) UnityEngine.DebugLogHandler:Internal_Log_Injected (UnityEngine.LogType,UnityEngine.LogOption,UnityEngine.Bindings.ManagedSpanWrapper&,intptr)
+ #5  (Mono JIT Code) [DebugLogHandler.cs:10] UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+ #6 ???
+ #7 ???
+ #8 mono_runtime_invoke
+ #9 mono_runtime_invoke_profiled(MonoMethod*, ScriptingObjectPtr, void**, MonoException**, MonoClass*)
+ #10 mono_runtime_object_init_exception(ScriptingObjectPtr, ScriptingCtorCache*, MonoException**)
+ #11 scripting_unity_engine_object_new_and_invoke_default_constructor(ScriptingClassPtr, Object*, ScriptingExceptionPtr*)
+ #12 SerializableManagedRef::RebuildMonoInstance(Object*, ScriptingClassPtr, ScriptingObjectPtr, MonoScript*)
+ #13 SerializableManagedRefsUtilities::RestoreBackups(DomainReloadingData const&)
+ #14 MonoManager::FinalizeReload()
+ #15 ScriptingInitializer::FinalizeReload()
+ #16 AssetImportWorkerClient::ReloadScriptingDomain()
+ #17 core::mutable_function<void ()>::DispatchT<IOService::PostHelper<AssetImportWorkerClient::HandleMessage(PrepareMessage const&)::$_4>(AssetImportWorkerClient::HandleMessage(PrepareMessage const&)::$_4&&, IOService::WrapCallableInFunctionTag)::{lambda()#1}>::Dispatch()
+ #18 asio::detail::completion_handler<core::mutable_function<void ()>, asio::io_context::basic_executor_type<std::allocator<void>, 0u> >::do_complete(void*, asio::detail::scheduler_operation*, std::error_code const&, unsigned long)
+ #19 asio::detail::scheduler::do_run_one(asio::detail::conditionally_enabled_mutex::scoped_lock&, asio::detail::scheduler_thread_info&, std::error_code const&)
+ #20 asio::detail::scheduler::run(std::error_code&)
+ #21 IOService::Run(bool)
+ #22 AssetImportWorkerClient::Run()
+ #23 RunAssetImporterV2()
+ #24 Application::InitializeProject()
+ #25 InitializeUnity(void*)
+ #26 ???
+ #27 ???
+ #28 ???
+ #29 g_main_loop_run
+ #30 gtk_main
+ #31 main
+ #32 __libc_start_call_main
+ #33 __libc_start_main_alias_2
+ #34 _start
+
+Native extension for LinuxStandalone target not found
+Native extension for Android target not found
+Native extension for WebGL target not found
+Refreshing native plugins compatible for Editor in 0.57 ms, found 0 plugins.
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  1.147 seconds
+Domain Reload Profiling: 2411ms
+	BeginReloadAssembly (508ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (174ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (129ms)
+	RebuildCommonClasses (58ms)
+	RebuildNativeTypeToScriptingClass (15ms)
+	initialDomainReloadingComplete (43ms)
+	LoadAllAssembliesAndSetupDomain (641ms)
+		LoadAssemblies (436ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (287ms)
+			TypeCache.Refresh (17ms)
+				TypeCache.ScanAssembly (0ms)
+			BuildScriptInfoCaches (251ms)
+			ResolveRequiredComponents (14ms)
+	FinalizeReload (1148ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (828ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (28ms)
+			SetLoadedEditorAssemblies (7ms)
+			BeforeProcessingInitializeOnLoad (262ms)
+			ProcessInitializeOnLoadAttributes (399ms)
+			ProcessInitializeOnLoadMethodAttributes (125ms)
+			AfterProcessingInitializeOnLoad (6ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (31ms)
+Refreshing native plugins compatible for Editor in 0.57 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6604 unused Assets / (6.0 MB). Loaded Objects now: 7475.
+Memory consumption went from 138.3 MB to 132.3 MB.
+Total: 17.619056 ms (FindLiveObjects: 0.684723 ms CreateObjectMapping: 1.231601 ms MarkObjects: 11.598600 ms  DeleteObjects: 4.103479 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+Begin MonoManager ReloadAssembly
+Symbol file LoadedFromMemory is not a mono symbol file
+- Loaded All Assemblies, in  0.946 seconds
+Refreshing native plugins compatible for Editor in 0.49 ms, found 0 plugins.
+BuildProfileContext singleton already exists.
+ #0 PlatformStacktrace::GetStacktrace(int)
+ #1 Stacktrace::GetStacktrace(int)
+ #2 DebugStringToFile(DebugStringToFileData const&)
+ #3 DebugLogHandler_CUSTOM_Internal_Log(LogType, LogOption, BindingsManagedSpan*, void*)
+ #4  (Mono JIT Code) (wrapper managed-to-native) UnityEngine.DebugLogHandler:Internal_Log_Injected (UnityEngine.LogType,UnityEngine.LogOption,UnityEngine.Bindings.ManagedSpanWrapper&,intptr)
+ #5  (Mono JIT Code) [DebugLogHandler.cs:10] UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+ #6 ???
+ #7 ???
+ #8 mono_runtime_invoke
+ #9 mono_runtime_invoke_profiled(MonoMethod*, ScriptingObjectPtr, void**, MonoException**, MonoClass*)
+ #10 mono_runtime_object_init_exception(ScriptingObjectPtr, ScriptingCtorCache*, MonoException**)
+ #11 scripting_unity_engine_object_new_and_invoke_default_constructor(ScriptingClassPtr, Object*, ScriptingExceptionPtr*)
+ #12 SerializableManagedRef::RebuildMonoInstance(Object*, ScriptingClassPtr, ScriptingObjectPtr, MonoScript*)
+ #13 SerializableManagedRefsUtilities::RestoreBackups(DomainReloadingData const&)
+ #14 MonoManager::FinalizeReload()
+ #15 ScriptingInitializer::FinalizeReload()
+ #16 AssetImportWorkerClient::ReloadScriptingDomain()
+ #17 core::mutable_function<void ()>::DispatchT<IOService::PostHelper<AssetImportWorkerClient::HandleMessage(PrepareMessage const&)::$_4>(AssetImportWorkerClient::HandleMessage(PrepareMessage const&)::$_4&&, IOService::WrapCallableInFunctionTag)::{lambda()#1}>::Dispatch()
+ #18 asio::detail::completion_handler<core::mutable_function<void ()>, asio::io_context::basic_executor_type<std::allocator<void>, 0u> >::do_complete(void*, asio::detail::scheduler_operation*, std::error_code const&, unsigned long)
+ #19 asio::detail::scheduler::do_run_one(asio::detail::conditionally_enabled_mutex::scoped_lock&, asio::detail::scheduler_thread_info&, std::error_code const&)
+ #20 asio::detail::scheduler::run(std::error_code&)
+ #21 IOService::Run(bool)
+ #22 AssetImportWorkerClient::Run()
+ #23 RunAssetImporterV2()
+ #24 Application::InitializeProject()
+ #25 InitializeUnity(void*)
+ #26 ???
+ #27 ???
+ #28 ???
+ #29 g_main_loop_run
+ #30 gtk_main
+ #31 main
+ #32 __libc_start_call_main
+ #33 __libc_start_main_alias_2
+ #34 _start
+
+Native extension for LinuxStandalone target not found
+Native extension for Android target not found
+Native extension for WebGL target not found
+Refreshing native plugins compatible for Editor in 0.57 ms, found 0 plugins.
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  1.074 seconds
+Domain Reload Profiling: 2021ms
+	BeginReloadAssembly (259ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (25ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (76ms)
+	RebuildCommonClasses (52ms)
+	RebuildNativeTypeToScriptingClass (13ms)
+	initialDomainReloadingComplete (37ms)
+	LoadAllAssembliesAndSetupDomain (586ms)
+		LoadAssemblies (375ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (274ms)
+			TypeCache.Refresh (10ms)
+				TypeCache.ScanAssembly (0ms)
+			BuildScriptInfoCaches (247ms)
+			ResolveRequiredComponents (14ms)
+	FinalizeReload (1075ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (780ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (21ms)
+			SetLoadedEditorAssemblies (8ms)
+			BeforeProcessingInitializeOnLoad (242ms)
+			ProcessInitializeOnLoadAttributes (403ms)
+			ProcessInitializeOnLoadMethodAttributes (100ms)
+			AfterProcessingInitializeOnLoad (6ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (29ms)
+Refreshing native plugins compatible for Editor in 0.63 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6604 unused Assets / (5.0 MB). Loaded Objects now: 7478.
+Memory consumption went from 138.4 MB to 133.4 MB.
+Total: 15.373303 ms (FindLiveObjects: 0.813577 ms CreateObjectMapping: 1.715259 ms MarkObjects: 9.114036 ms  DeleteObjects: 3.729270 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+Refreshing native plugins compatible for Editor in 0.56 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 18 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 18 unused Assets / (1.7 MB). Loaded Objects now: 7478.
+Memory consumption went from 134.6 MB to 132.9 MB.
+Total: 11.937648 ms (FindLiveObjects: 0.397638 ms CreateObjectMapping: 0.409083 ms MarkObjects: 9.274329 ms  DeleteObjects: 1.855584 ms)
+
+Prepare: number of updated asset objects reloaded= 178
+========================================================================
+Received Prepare
+Refreshing native plugins compatible for Editor in 0.55 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 16 unused Assets / (1.7 MB). Loaded Objects now: 7478.
+Memory consumption went from 135.0 MB to 133.4 MB.
+Total: 9.045852 ms (FindLiveObjects: 0.384455 ms CreateObjectMapping: 0.381120 ms MarkObjects: 7.972124 ms  DeleteObjects: 0.307140 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+[Licensing::Client] Successfully resolved entitlement details
+Begin MonoManager ReloadAssembly
+[Licensing::Client] Successfully resolved entitlement details
+Symbol file LoadedFromMemory is not a mono symbol file
+- Loaded All Assemblies, in  1.589 seconds
+Refreshing native plugins compatible for Editor in 0.62 ms, found 0 plugins.
+BuildProfileContext singleton already exists.
+ #0 PlatformStacktrace::GetStacktrace(int)
+ #1 Stacktrace::GetStacktrace(int)
+ #2 DebugStringToFile(DebugStringToFileData const&)
+ #3 DebugLogHandler_CUSTOM_Internal_Log(LogType, LogOption, BindingsManagedSpan*, void*)
+ #4  (Mono JIT Code) (wrapper managed-to-native) UnityEngine.DebugLogHandler:Internal_Log_Injected (UnityEngine.LogType,UnityEngine.LogOption,UnityEngine.Bindings.ManagedSpanWrapper&,intptr)
+ #5  (Mono JIT Code) [DebugLogHandler.cs:10] UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+ #6 ???
+ #7 ???
+ #8 mono_runtime_invoke
+ #9 mono_runtime_invoke_profiled(MonoMethod*, ScriptingObjectPtr, void**, MonoException**, MonoClass*)
+ #10 mono_runtime_object_init_exception(ScriptingObjectPtr, ScriptingCtorCache*, MonoException**)
+ #11 scripting_unity_engine_object_new_and_invoke_default_constructor(ScriptingClassPtr, Object*, ScriptingExceptionPtr*)
+ #12 SerializableManagedRef::RebuildMonoInstance(Object*, ScriptingClassPtr, ScriptingObjectPtr, MonoScript*)
+ #13 SerializableManagedRefsUtilities::RestoreBackups(DomainReloadingData const&)
+ #14 MonoManager::FinalizeReload()
+ #15 ScriptingInitializer::FinalizeReload()
+ #16 AssetImportWorkerClient::ReloadScriptingDomain()
+ #17 core::mutable_function<void ()>::DispatchT<IOService::PostHelper<AssetImportWorkerClient::HandleMessage(PrepareMessage const&)::$_4>(AssetImportWorkerClient::HandleMessage(PrepareMessage const&)::$_4&&, IOService::WrapCallableInFunctionTag)::{lambda()#1}>::Dispatch()
+ #18 asio::detail::completion_handler<core::mutable_function<void ()>, asio::io_context::basic_executor_type<std::allocator<void>, 0u> >::do_complete(void*, asio::detail::scheduler_operation*, std::error_code const&, unsigned long)
+ #19 asio::detail::scheduler::do_run_one(asio::detail::conditionally_enabled_mutex::scoped_lock&, asio::detail::scheduler_thread_info&, std::error_code const&)
+ #20 asio::detail::scheduler::run(std::error_code&)
+ #21 IOService::Run(bool)
+ #22 AssetImportWorkerClient::Run()
+ #23 RunAssetImporterV2()
+ #24 Application::InitializeProject()
+ #25 InitializeUnity(void*)
+ #26 ???
+ #27 ???
+ #28 ???
+ #29 g_main_loop_run
+ #30 gtk_main
+ #31 main
+ #32 __libc_start_call_main
+ #33 __libc_start_main_alias_2
+ #34 _start
+
+Native extension for LinuxStandalone target not found
+Native extension for Android target not found
+Native extension for WebGL target not found
+Refreshing native plugins compatible for Editor in 0.71 ms, found 0 plugins.
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  1.458 seconds
+Domain Reload Profiling: 3048ms
+	BeginReloadAssembly (336ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (37ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (92ms)
+	RebuildCommonClasses (66ms)
+	RebuildNativeTypeToScriptingClass (17ms)
+	initialDomainReloadingComplete (46ms)
+	LoadAllAssembliesAndSetupDomain (1124ms)
+		LoadAssemblies (711ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (529ms)
+			TypeCache.Refresh (257ms)
+				TypeCache.ScanAssembly (211ms)
+			BuildScriptInfoCaches (250ms)
+			ResolveRequiredComponents (17ms)
+	FinalizeReload (1459ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (1066ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (23ms)
+			SetLoadedEditorAssemblies (11ms)
+			BeforeProcessingInitializeOnLoad (300ms)
+			ProcessInitializeOnLoadAttributes (598ms)
+			ProcessInitializeOnLoadMethodAttributes (125ms)
+			AfterProcessingInitializeOnLoad (9ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (44ms)
+Refreshing native plugins compatible for Editor in 0.68 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6604 unused Assets / (4.4 MB). Loaded Objects now: 7482.
+Memory consumption went from 138.7 MB to 134.3 MB.
+Total: 14.145689 ms (FindLiveObjects: 0.781914 ms CreateObjectMapping: 1.508316 ms MarkObjects: 9.145181 ms  DeleteObjects: 2.708977 ms)
+
+Prepare: number of updated asset objects reloaded= 0

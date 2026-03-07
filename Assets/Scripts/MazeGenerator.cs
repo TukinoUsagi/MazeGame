@@ -14,8 +14,13 @@ public class MazeGenerator : MonoBehaviour
 
     void Start()
     {
+            Debug.Log("GenerateMaze");  
         GenerateMaze();
+
+            Debug.Log("BuildMaze");  
         BuildMaze();
+
+            Debug.Log("PlacePlayer");          
         PlacePlayer();
         //  player.transform.position = FindCenter();
     }
