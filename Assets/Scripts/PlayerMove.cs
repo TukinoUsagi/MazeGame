@@ -2,10 +2,10 @@ using UnityEngine;
 
 public class PlayerMove : MonoBehaviour
 {
-    public float moveSpeed = 5f;
-    public float rotateSpeed = 120f;
+    public float moveSpeed = 3f;
+    public float rotateSpeed = 150f;
 
-    public Joystick joystick;
+    public FloatingJoystick joystick;
 
     CharacterController controller;
 
@@ -16,15 +16,27 @@ public class PlayerMove : MonoBehaviour
 
     void Update()
     {
-        float move = Input.GetAxis("Vertical");     // 前後
-        float turn = Input.GetAxis("Horizontal");   // 左右
+        // キーボード
+        float keyMove = Input.GetAxis("Vertical");
+        float keyTurn = Input.GetAxis("Horizontal");
 
-        // プレイヤー回転
+        // ジョイスティック
+        float joyMove = joystick.Vertical;
+        float joyTurn = joystick.Horizontal;
+
+        // 合成
+        float move = keyMove + joyMove;
+        float turn = keyTurn + joyTurn;
+
+        // 回転
         transform.Rotate(0, turn * rotateSpeed * Time.deltaTime, 0);
 
-        // 前方向へ移動
+        // 前進
         Vector3 forward = transform.forward * move;
-
         controller.Move(forward * moveSpeed * Time.deltaTime);
+    
+    Debug.Log(joystick.Horizontal);
+    Debug.Log(joystick.Vertical);
+    
     }
 }
