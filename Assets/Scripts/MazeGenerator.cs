@@ -16,18 +16,18 @@ public class MazeGenerator : MonoBehaviour
 
     void Start()
     {
-            debugText.text = "GenerateMaze：Player Pos: " + transform.position.ToString();
+        //    debugText.text = "GenerateMaze：Player Pos: " + transform.position.ToString();
         GenerateMaze();
 
-            debugText.text = "BuildMaze：Player Pos: " + transform.position.ToString();
+        //    debugText.text = "BuildMaze：Player Pos: " + transform.position.ToString();
         BuildMaze();
 
-            debugText.text = "PlacePlayer：Player Pos: " + transform.position.ToString();
+        //    debugText.text = "PlacePlayer：Player Pos: " + transform.position.ToString();
         PlacePlayer();
         //  player.transform.position = FindCenter();
     }
 
-    void GenerateMaze()
+    public void GenerateMaze()
     {
         maze = new int[width, height];
 
@@ -109,7 +109,7 @@ public class MazeGenerator : MonoBehaviour
                     int x = cx + dx;
                     int y = cy + dy;
 
-                    if(maze[x,y] == 1)
+                    if(maze[x,y] == 0)
                     {
                         return new Vector3(x,1,y);
                     }
