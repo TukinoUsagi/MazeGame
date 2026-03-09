@@ -27,6 +27,15 @@ public class PlayerMove : MonoBehaviour
         if (joystick != null) {
         	joyMove += joystick.Vertical;
         	joyTurn += joystick.Horizontal;
+            Debug.Log(joystick.Horizontal);
+            Debug.Log(joystick.Vertical);
+        }
+
+        // スマホ入力
+        if(Application.isMobilePlatform)
+        {
+            keyMove += MobileInput.horizontal;
+            keyTurn +=  MobileInput.vertical;
         }
 
         // 合成
@@ -39,10 +48,8 @@ public class PlayerMove : MonoBehaviour
         // 前進
         Vector3 forward = transform.forward * move;
         controller.Move(forward * moveSpeed * Time.deltaTime);
-    
-        if (joystick != null) {
-            Debug.Log(joystick.Horizontal);
-            Debug.Log(joystick.Vertical);
-        }
+
+        Debug.Log(move);
+        Debug.Log(turn);
     }
 }
