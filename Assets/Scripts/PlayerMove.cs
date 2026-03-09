@@ -1,55 +1,61 @@
 using UnityEngine;
+using UnityEngine.InputSystem;
 
 public class PlayerMove : MonoBehaviour
 {
-    public float moveSpeed = 3f;
-    public float rotateSpeed = 150f;
+    public CharacterController controller;
 
+    public float moveSpeed = 5f;
+    public float turnSpeed = 180f;
+
+    // FloatingJoystick (Inspectorでセット)
     public FloatingJoystick joystick;
 
-    CharacterController controller;
-
-    void Start()
-    {
-        controller = GetComponent<CharacterController>();
-    }
+    float move;
+    float turn;
 
     void Update()
     {
-        // キーボード
-        float keyMove = Input.GetAxis("Vertical");
-        float keyTurn = Input.GetAxis("Horizontal");
+        // ===== キーボード入力 =====
+        float keyMove = 0f;
+        float keyTurn = 0f;
 
-        // ジョイスティック
-        float joyMove = 0;
-        float joyTurn = 0;
-        
-        if (joystick != null) {
-        	joyMove += joystick.Vertical;
-        	joyTurn += joystick.Horizontal;
-            Debug.Log(joystick.Horizontal);
-            Debug.Log(joystick.Vertical);
-        }
+        if (Keyboard.current.wKey.isPressed || Keyboard.current.upArrowKey.isPressed)
+            keyMove = 1f;
+        if (Keyboard.current.sKey.isPressed || Keyboard.current.downArrowKey.isPressed)
+            keyMove = -1f;
 
-        // スマホ入力
-        if(Application.isMobilePlatform)
+        if (Keyboard.current.aKey.isPressed || Keyboard.current.leftArrowKey.isPressed)
+            keyTurn = -1f;
+        if (Keyboard.current.dKey.isPressed || Keyboard.current.rightArrowKey.isPressed)
+            keyTurn = 1f;
+
+        // ===== ジョイスティック入力 =====
+        float joyMove = 0f;
+        float joyTurn = 0f;
+
+        if (joystick != null)
         {
-            keyMove += MobileInput.horizontal;
-            keyTurn +=  MobileInput.vertical;
+            joyMove = joystick.Vertical;
+            joyTurn = joystick.Horizontal;
         }
 
-        // 合成
-        float move = keyMove + joyMove;
-        float turn = keyTurn + joyTurn;
+        // ===== 入力合成 =====
+        move = keyMove + joyMove;
+        turn = keyTurn + joyTurn;
 
-        // 回転
-        transform.Rotate(0, turn * rotateSpeed * Time.deltaTime, 0);
+        move = Mathf.Clamp(move, -1f, 1f);
+        turn = Mathf.Clamp(turn, -1f, 1f);
 
-        // 前進
-        Vector3 forward = transform.forward * move;
-        controller.Move(forward * moveSpeed * Time.deltaTime);
+        // ===== 移動 =====
+        Vector3 moveDir = transform.forward * move * moveSpeed;
 
-        Debug.Log(move);
-        Debug.Log(turn);
+        controller.Move(moveDir * Time.deltaTime);
+
+        // ===== 回転 =====
+        transform.Rotate(0, turn * turnSpeed * Time.deltaTime, 0);
+
+        // ===== Debug =====
+        Debug.Log($"move:{move} turn:{turn}");
     }
 }
