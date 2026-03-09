@@ -18,8 +18,10 @@ MonoBehaviour:
   m_PlatformId: cb423bfea44b4d658edb8bc5d91a3024
   m_PlatformBuildProfile:
     rid: 3278450270355587073
-  m_OverrideGlobalSceneList: 0
-  m_Scenes: []
+  m_OverrideGlobalSceneList: 1
+  m_Scenes:
+  - m_enabled: 1
+    m_path: "Assets/Scenes/\u65B0InputSystem\u7248\u30D7\u30EC\u30A4\u30E4\u30FC\u79FB\u52D5\u30B3\u30FC\u30C9.unity"
   m_HasScriptingDefines: 0
   m_ScriptingDefines: []
   m_PlayerSettingsYaml:
